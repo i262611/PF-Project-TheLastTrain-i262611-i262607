@@ -1,13 +1,13 @@
+
 #include<iostream>
 #include "util.h"
 #include<cstring>
-using namespace std;
 
 int clampInt(int value, int minVal, int maxVal)
 {
-	if(value<minValue)
+	if(value<minVal)
 		{
-		return minValue;
+		return minVal;
 		}
 	else if(value>maxVal)
 		{
@@ -20,24 +20,26 @@ int clampInt(int value, int minVal, int maxVal)
 }
 
 
-void trimWhitespace(char str[])
+void trimWhitespace(char* str)
 {
-	if(str[0]==0;
+	if(str[0]=='\0')
 	{
-		return 0;
+		return;
 	}
-	int start=0;
-	while(str[start]==' ' || str[start]=='\' || str[start]=='\n' || str[start]=='\r')
+	
+int start=0;
+	while( str[start]==' ' || str[start]=='\t' || str[start]=='\n' || str[start]=='\r')
 	start++;
+	
 	int end=std::strlen(str)-1;
-	while(end>=start && str[end]==' ' || str[end]=='\r' || str[end]=='\n')
+	while(end>=start && (str[end]==' ' || str[end]=='\t' || str[end]=='\r' || str[end]=='\n'))
 	{
 		end--;
 	}
 	int writeIdx=0;
 	for(int i=start;i<=end;i++)
 	{
-		str[writeIdx++]=str[[i];
+		str[writeIdx++]=str[i];
 	}
 	str[writeIdx]='\0';
 }
