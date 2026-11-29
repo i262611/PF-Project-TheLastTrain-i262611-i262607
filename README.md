@@ -1,6 +1,6 @@
 # The Last Train
 
-CS-1002 Programming Fundamentals. A text game on a 5-floor building. You rescue an injured passenger and a cat, open a cabinet with code 427, repair Lift 2, and board the train in F5-R2 before energy or time reaches 0.
+DS Programming Fundamentals. A text game on a 5-floor building. You rescue an injured passenger and a cat, open a cabinet with code 427, repair Lift 2, and board the train in F5-R2 before energy or time reaches 0.
 
 The program uses functions and parallel arrays. It does not use classes or structs. That matches the skeleton that came with the project. The course brief also mentions structs. The function list in the skeleton has no place to put a struct, so the code stays with the arrays the headers already declare.
 
