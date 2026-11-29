@@ -12,7 +12,7 @@ The program uses functions and parallel arrays. It does not use classes or struc
 - `src/core/`: the game (`main_core.cpp`, `level.cpp`, `simulator.cpp`, `physics.cpp`, `switches.cpp`, `logger.cpp`, `util.cpp`, `viewer_iface_core.cpp`).
 - `data/`: `building.txt`, `initial-state.txt`, and the input tests.
 - `out/`: `savegame.txt` and `game_summary.txt`.
-- `docs/`: `Project_Diagram.jpg`, `Flowchart.png`, `ConsoleUI.png`, and `TheLastTrain-i262611-i262607.pptx`.
+- `docs/`: `Project_Diagram.jpg`, `Flowchart.png`, and `ConsoleUI.png`.
 
 ## Build
 
