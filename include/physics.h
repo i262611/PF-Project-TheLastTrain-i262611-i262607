@@ -14,7 +14,9 @@ bool canTraverse(int targetFloor, int targetRoom, char connType,
 
 void applyResourceDelta(int& energy, int& time, int deltaEnergy, int deltaTime);
 void applyScoreDelta(int& score, int deltaScore);
-
+void resetResourceSpent();
+int resourceEnergySpent();
+int resourceTimeSpent();
 bool hasItem(const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount, char itemSymbol);
 bool addItem(char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount, char itemSymbol);
 bool removeItem(char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount, char itemSymbol);
