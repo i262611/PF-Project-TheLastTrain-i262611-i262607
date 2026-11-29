@@ -1,73 +1,64 @@
-#include<iostream>
 #include "util.h"
-#include<cstring>
-using namespace std;
 
-int clampInt(int value, int minVal, int maxVal)
-{
-	if(value<minValue)
-		{
-		return minValue;
-		}
-	else if(value>maxVal)
-		{
-		return maxVal;
-		}
-	else
-		{
-		return value;
-		}
+#include <cstring>
+#include <iostream>
+
+int clampInt(int val, int minVal, int maxVal) {
+    if (val < minVal) {
+        return minVal;
+    }
+    if (val > maxVal) {
+        return maxVal;
+    }
+    return val;
 }
 
+void trimWhitespace(char* str) {
+    if (str == nullptr) {
+        return;
+    }
 
-void trimWhitespace(char str[])
-{
-	if(str[0]==0;
-	{
-		return 0;
-	}
-	int start=0;
-	while(str[start]==' ' || str[start]=='\' || str[start]=='\n' || str[start]=='\r')
-	start++;
-	int end=std::strlen(str)-1;
-	while(end>=start && str[end]==' ' || str[end]=='\r' || str[end]=='\n')
-	{
-		end--;
-	}
-	int writeIdx=0;
-	for(int i=start;i<=end;i++)
-	{
-		str[writeIdx++]=str[[i];
-	}
-	str[writeIdx]='\0';
+    char* start = str;
+    while (*start == ' ' || *start == '\t' || *start == '\r' || *start == '\n') {
+        start++;
+    }
+
+    if (start != str) {
+        char* dest = str;
+        while (*start != '\0') {
+            *dest = *start;
+            dest++;
+            start++;
+        }
+        *dest = '\0';
+    }
+
+    int len = static_cast<int>(std::strlen(str));
+    while (len > 0) {
+        char last = str[len - 1];
+        if (last != ' ' && last != '\t' && last != '\r' && last != '\n') {
+            break;
+        }
+        str[len - 1] = '\0';
+        len--;
+    }
 }
 
 bool stringEquals(const char* a, const char* b) {
-    if (a==nullptr||b==nullptr) 
-	{
-        return a==b;
-   	}
-
-    int i = 0;
-    while (a[i]!='\0' && b[i]!='\0') {
-        if (a[i]!=b[i]) 
-	{
-            return false;
-        }
-        i++;
+    if (a == nullptr || b == nullptr) {
+        return false;
     }
-    return (a[i]=='\0' && b[i]=='\0');
+    return std::strcmp(a, b) == 0;
 }
 
 void printHeader(const char* title) {
-    std::cout << "========================================\n";
-    if (title!=nullptr) 
-	{
-        std::cout<<title<<"\n";
-	}
-    std::cout<<"========================================\n";
+    std::cout << "-------------------------------------------\n";
+    if (title != nullptr) {
+        std::cout << " " << title << "\n";
+    }
+    std::cout << "-------------------------------------------\n";
 }
 
 void clearScreen() {
-	std::cout<<"\033[2J\033[1;1H";
+    std::cout << "\n\n";
 }
