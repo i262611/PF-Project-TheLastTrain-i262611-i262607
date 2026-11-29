@@ -1,0 +1,34 @@
+THE LAST TRAIN
+SESSION REPORT
+RESULT: VICTORY
+SCORE: 520
+REMAINING_ENERGY: 6
+REMAINING_TIME: 2
+OBJECTIVES:
+- Master Key Collected: YES (+10)
+- Clue Digit 4 Found: YES (+10)
+- Clue Digit 2 Found: YES (+10)
+- Clue Digit 7 Found: YES (+10)
+- Cabinet Unlocked: YES (+30)
+- Train Key Acquired: YES (+10)
+- Fuse Collected: YES
+- Fuse Installed: YES (+20)
+- Lift Pass Collected: YES (+20)
+- Lift 2 Repaired: YES
+- Passenger Rescued: YES (+100)
+- Cat Carrier Collected: YES
+- Cat Secured: YES (+100)
+- Train Prepared: YES (+100)
+- Mission Won: YES (+100)
+- Mission Failed: NO
+COMPLETED_COUNT: 15
+MAX_SCORE: 520
+NOTES:
+Rejected actions do not change Energy or Time.
+The same starting state and the same commands produce this report again.
+SESSION_AUDIT:
+MOVES: 31
+ACCEPTED_COMMANDS: 47
+REJECTED_COMMANDS: 0
+ENERGY_SPENT: 94
+TIME_SPENT: 63

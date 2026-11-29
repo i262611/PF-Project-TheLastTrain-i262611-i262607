@@ -1,0 +1,5 @@
+1 1
+move 1 3
+move 9 1
+collect key
+quit
